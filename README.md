@@ -2,6 +2,9 @@
 
 This is a simple BASIC game for the ZX Spectrum that allows to play chess using the Spectranet interface.
 
+<img src="images/spectra-chess.png" alt="front" width="300">
+
+
 It works using a proxy like this on an public internet server:
 
 ```
