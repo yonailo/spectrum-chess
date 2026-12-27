@@ -2,8 +2,9 @@
 
 This is a simple BASIC game for the ZX Spectrum that allows to play chess using the Spectranet interface.
 
-<img src="images/spectra-chess.png" alt="front" width="300">
+<img src="images\screen.png" alt="loading screen" width="300" />
 
+<img src="images/spectra-chess.png" alt="front" width="300">
 
 It works using a proxy like this on an public internet server:
 
@@ -32,3 +33,6 @@ root@tuxe:~#
 3. Apply a hard reset, you should see a NTFS server screen. Come back to BASIC and load the tape "chess.tap"
 4. One peer should choose whites and the other blacks.
 
+## Credits
+
+The loading screen has been designed by DOkky. It is shown in the "chess_with_ping_pong_protocol" version only.
